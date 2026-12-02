@@ -126,6 +126,7 @@ ridge.fit(X_scaled, y)
 print("L2 Selection:", X.columns[ridge.get_support()].tolist())
 ```
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/82bc5eb6-3bf3-405c-a800-5b6950b9f212" />
+<img width="997" height="83" alt="image" src="https://github.com/user-attachments/assets/c64f7bd7-16b5-4d1f-837a-8e56514cc9e6" />
 
 ## RESULT:
 Thus, the given dataset was successfully read, and Feature Scaling and Feature Selection were performed. The processed data was successfully saved to a file.
